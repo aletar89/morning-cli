@@ -1,0 +1,3 @@
+interface:
+  display_name: "Morning CLI"
+  short_description: "Find Morning documents, reconcile receipts, and fetch PDFs"

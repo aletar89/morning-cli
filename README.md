@@ -10,6 +10,10 @@ On Windows, run [setup.ps1](./setup.ps1) once in your own PowerShell terminal fr
 powershell.exe -NoProfile -File .\setup.ps1
 ```
 
+## Optional Codex skill
+
+The [Morning skill](./skills/morning/SKILL.md) guides Codex through document searches, receipt reconciliation, PDF downloads and previews. To use it across projects, copy the `skills/morning` folder into `~/.agents/skills/` and invoke `$morning`. The skill defaults to lookups. The service still allows writes with the API key's permissions.
+
 ## Usage
 
 Run the [CLI](./Morning.cs) as the Windows user who launched setup. Applications and agents need access to the local named pipe.
