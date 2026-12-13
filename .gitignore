@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+private/
+key.bin*
+.env
+.env.*
+.local/
